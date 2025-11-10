@@ -1,0 +1,105 @@
+*{
+    font-family: "Roboto", sans-serif;}
+h1{
+    text-align: center;
+    color: #0AB8FC;
+}
+.para1{
+    text-align: end;
+}
+ul li{
+    float: left;
+    list-style: none;
+    margin: 5px;
+}
+.div1{
+    padding-top: 20px;
+    background: linear-gradient(to right,
+  rgba(0, 115, 145, 1) 0%,
+  rgba(0, 200, 150, 1) 35%,
+  rgba(180, 220, 90, 1) 70%,
+  rgba(255, 220, 70, 1) 100%
+);
+margin-top: 15px;
+}
+.starterheading{
+    color:  #0AB8FC;
+    text-align: end;
+}
+.para2{
+    text-align: end;
+}
+.span1{
+    float: right;
+}
+.para4{
+    font-size: 32px;
+   text-align: right;
+}
+.para5{
+    font-size: 15px;
+}
+.span2{
+    float: right;
+}
+.span3{
+    float: right;
+}
+.heading2{
+    text-align: left;
+     color:  #0AB8FC;
+}
+.para7{
+    font-size: 22px;
+}
+.div2{
+       background: linear-gradient(to right,
+  rgba(0, 115, 145, 1) 0%,
+  rgba(0, 200, 150, 1) 35%,
+  rgba(180, 220, 90, 1) 70%,
+  rgba(255, 220, 70, 1) 100%
+);   
+}
+.heading3{
+    text-align: center;
+    color: #0AB8FC;
+}
+.para8{
+    text-align: center;
+}
+.para9{
+    text-align: center;
+    font-size: 27px;
+}
+.para10{
+    text-align: center;
+}
+.para11{
+    text-align: center;
+}
+.para12{
+    text-align: center;
+}
+.div3{
+    background: linear-gradient(to right,
+  rgba(0, 115, 145, 1) 0%,
+  rgba(0, 200, 150, 1) 35%,
+  rgba(180, 220, 90, 1) 70%,
+  rgba(255, 220, 70, 1) 100%
+);    
+}
+.heading4{
+    color: #0AB8FC;
+    text-align: left;
+}
+.para16{
+    font-size: 25px;
+}
+.div4{
+     background: linear-gradient(to right,
+  rgba(0, 115, 145, 1) 0%,
+  rgba(0, 200, 150, 1) 35%,
+  rgba(180, 220, 90, 1) 70%,
+  rgba(255, 220, 70, 1) 100%
+);    
+}
